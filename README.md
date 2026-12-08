@@ -455,6 +455,7 @@ If you would like your mini rack added to this list, please open a [new issue](h
 | geerlingguy | 2026 | [Mobile homelab that fits in my carry-on](https://github.com/geerlingguy/mini-rack/issues/330) |
 | SkalaNetworks | 2026 | [12 U 10" Rack with 4 ThinkCenters](https://github.com/geerlingguy/mini-rack/issues/342) |
 | alanb128 | 2026 | [Standard Def TV Station Mini Rack for Broadcasting to Old TVs](https://github.com/geerlingguy/mini-rack/issues/343) |
+| AHumanFromEarth | 2026 | [Extruded Aluminum Rack](https://github.com/geerlingguy/mini-rack/issues/347) |
 
 [Browse all issues tagged 'build showcase'](https://github.com/geerlingguy/mini-rack/labels/build%20showcase) (includes in-progress builds).
 
