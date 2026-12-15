@@ -116,7 +116,7 @@ Some PDUs can be remotely managed, other PDUs are basically rack-mountable surge
 | [netBooter NP-02B Remote Switched PDU](https://amzn.to/40lpnjZ) | 1U | 2x NEMA 5-15R (type B) outlet |
 | [NETIO PowerPDU 4KB](https://www.netio-products.com/en/device/powerpdu-4kb) | 1U | 4x NEMA 5-15R (type B) outlet, [NETIO RM2 2x4C rack mounts](https://www.netio-products.com/en/accessory/netio-rm2-2x4c) |
 | [NETIO PowerPDU 4KS](https://www.netio-products.com/en/device/powerpdu-4ks) | 1U | 4x C13 (type S) outlet, [NETIO RM2 2x4C rack mounts](https://www.netio-products.com/en/accessory/netio-rm2-2x4c) |
-| [PDUOnline (UK) 10" Rack PDUs](https://pduonline.co.uk/product-category/rack-pdus/10-horizontal-pdus/) | 1U | 4x UK (type G) outlet / 2x UK (type G), 1x C13 (type S), 1x C19 (type T) outlet / 2x UK (type G), 4x C13 (type S) outlet / 8x C13 (type S) outlet |
+| [PDUOnline (UK) 10" Rack PDUs](https://pduonline.co.uk/product-category/rack-pdus/10-horizontal-pdus/) | 1.25U | 4x UK (type G) outlet / 2x UK (type G), 1x C13 (type S), 1x C19 (type T) outlet / 2x UK (type G), 4x C13 (type S) outlet / 8x C13 (type S) outlet |
 | [Tripp Lite PDU15NETLX Single Phase Switched Mini PDU](https://amzn.to/3Dmy0mw) | 1U | 2x NEMA 5-15R (type B) outlet |
 | [the t.racks Power 3 Power Strip](https://www.thomann.de/intl/the_t.racks_power_3.htm) | 1U | 3x Schuko (type F) outlet  |
 | [Tupavco TP1713 Mini Rack PDU with Protection](https://amzn.to/41JChus) | 1U | 4x NEMA 5-15R (type B) outlet |
