@@ -258,6 +258,7 @@ This section is for _systems_, not individual 3D printable parts. For parts like
   - [MRP's 3D Printable 10" Mini Rack](https://www.printables.com/model/1173672-10-mini-rack-all-3d-printable)
   - [kellervater's HomeRacker System](https://github.com/kellervater/homeracker)
   - [ilanKushnir's KWS Rack](https://makerworld.com/en/collections/17479078-kws-rack-system)
+  - [Atelier Baie 10″ - web configurator for fully 3D-printable 10" racks and modules](https://rack10.bokcfactory.com/?lang=en&utm_source=minirack)
 
 ### <a name="mini-pc-server-shelves"></a>Mini PC / Server Shelves
 
