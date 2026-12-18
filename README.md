@@ -175,11 +175,16 @@ In this section, gear will be split between devices which natively mount in a 10
 | :-------- | :------- | :------- |
 | [Digitus DN-80115](https://de.assmann.shop/en/Active-Network-Components/Network-Switches/10-Network-Switches/16-Port-Gigabit-Switch-10-inch-Unmanaged.html) | 1U | Switch Unmanaged, 16x 1G RJ45 |
 | [Digitus DN-80117](https://de.assmann.shop/en/Active-Network-Components/Network-Switches/10-Network-Switches/8-Port-Gigabit-Switch-10-Inch-Managed.html) | 1U | Switch Managed, 8x 1G RJ45 |
+| [FS.COM S3240C-24P](https://www.fs.com/de/products/331201.html) | 1U | Switch Managed, 24x 1G RJ45 (PoE+) / 4x 10G SFP+, 215mm wide, tight fit in some racks |
+| [FS.COM S3240C-24T](https://www.fs.com/de/products/331177.html) | 1U | Switch Managed, 24x 1G RJ45 / 4x 10G SFP+, 215mm wide, tight fit in some racks |
+| [FS.COM S3400C-24MG4S](https://www.fs.com/de/products/240833.html) | 1U | Switch Managed, 24x 2.5G RJ45 / 4x 10G SFP+, 215mm wide, tight fit in some racks |
+| [FS.COM S3400C-24MG4S-P](https://www.fs.com/de/products/240835.html) | 1U | Switch Managed, 24x 2.5G RJ45 (PoE+) / 4x 10G SFP+, 215mm wide, tight fit in some racks |
 | [GiGaPlus GP-S25-0802P](https://amzn.to/4iGMxJR) | 1U | Switch Unmanaged, 8x 2.5G RJ45 (PoE, PoE+) / 2x 10G SFP+, [3D printed rack ears](https://github.com/geerlingguy/mini-rack/issues/76) |
 | [Intellinet 16-Port Gigabit Ethernet Switch](https://amzn.to/43Akp5Z) | 1U | Switch Unmanaged, 16x 1G RJ45 (comes w/10" and 19" rack ears) |
 | [MikroTik CRS112-8P-4S-IN](https://amzn.to/4fivRpi) | 1U | Switch Managed, 8x 1G RJ45 (PoE, PoE+) / 4x 1G SFP |
 | [MikroTik CRS310-1G-5S-4S+IN](https://amzn.to/3VJKYBe) | 1U | Switch Managed, 1x 1G RJ45 / 5x 1G SFP / 4x 10G SFP+ |
 | [MikroTik CRS310-8G+2S+IN](https://amzn.to/3Dx4smb) | 1U | Switch Managed, 8x 2.5G RJ45 / 2x 10G SFP+ |
+| [MikroTik CRS804-DDQ](https://mikrotik.com/product/crs804_ddq) | 1U | Switch Managed, 2x 1G/10G RJ45 / 4x 400G QSFP-DD, 218mm wide, tight fit in some racks |
 | [MikroTik CSS318-16G-2S+IN](https://mikrotik.com/product/css318_16g_2s_in) | 1U | Switch Managed, 16x 1G RJ45 / 2x 10G SFP+ |
 | [MikroTik CSS610-8G-2S+IN](https://amzn.to/3OYAjyV) | 1U | Switch Managed, 8x 1G RJ45 / 2x 10G SFP+ |
 | [MikroTik L009UiGS-RM](https://mikrotik.com/product/l009uigs_rm) | 0.5U | Router, 8x 1G RJ45 / 1 x 2.5G SFP |
