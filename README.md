@@ -272,6 +272,7 @@ There are a variety of commercial options to mount Mini ITX motherboards (or SBC
   - [MyElectronics 10" 2U Mini ITX Short-Depth PC enclosure](https://amzn.to/41H6wCe)
   - [DeskPi RackMate 10" 2U Mini ITX shelf](https://frame.work/products/deskpi-rackmate-10-inch-2u-mini-itx-shelf)
   - [Parametric 10 inch Server Rack Mount (3D Printable)](https://www.printables.com/model/1188439-parametric-10-inch-server-rack-mount)
+  - [Rack Mount Plates 10" CNC Aluminum Mounts](https://www.rackmountplates.com/mounts/10-inch-mini-rack-1u-metal-mount-deskpi-rackmate) (laser-cut and press-brake formed 5052-H32 aluminum 1U–2U mounts for 1L Mini-PCs, Mac mini M4, NVIDIA DGX Spark / GB10, and UniFi gateways; ships to US only)
   - [Raw Hardware R-CASE mITX 10"](https://rawhardware.com/r-case-7-mitx-10)
 
 ### <a name="sbc-shelves"></a>SBC Shelves
@@ -293,6 +294,7 @@ It can be difficult to adapt storage devices (especially full 3.5" hard drives!)
 
   - [GeeekPi / DeskPi RackMate SBC Shelf](https://amzn.to/49H76C6) (can hard-mount two 2.5" HDDs side by side)
   - [10" Rack Hard Drive Mount](https://www.printables.com/model/142325-10-rack-harddrive-mount) (can hard-mount two 3.5" drives)
+  - [Rack Mount Plates 10" 3U 8-Bay 3.5" HDD SAS/SATA Enclosure](https://www.rackmountplates.com/mounts/10-inch-3u-8-bay-hdd-sas-rack-enclosure) (CNC-bent 5052-H32 aluminum enclosure for eight bare 3.5" drives; ships to US only)
   - [Raw Hardware 6 x HDD Holder](https://rawhardware.com/r-case-6-x-hdd-holder-1r-10)
 
 ### <a name="shelves-and-blanking-panels"></a>Shelves and Blanking Panels
