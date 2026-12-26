@@ -275,6 +275,7 @@ There are a variety of commercial options to mount Mini ITX motherboards (or SBC
   - [Rackify 10" 1U mounts for Lenovo Tiny, HP Mini and Dell Micro](https://rackify.net/collections/10-inch-rack-mounts) (with optional keystone slots next to the PC, 3D printed in Nashville)
   - [Rack Mount Plates 10" CNC Aluminum Mounts](https://www.rackmountplates.com/mounts/10-inch-mini-rack-1u-metal-mount-deskpi-rackmate) (laser-cut and press-brake formed 5052-H32 aluminum 1U–2U mounts for 1L Mini-PCs, Mac mini M4, NVIDIA DGX Spark / GB10, and UniFi gateways; ships to US only)
   - [Raw Hardware R-CASE mITX 10"](https://rawhardware.com/r-case-7-mitx-10)
+  - [RunAHomeLab Mac mini M4 10" 2U Rack Mount (3D Printable)](https://www.printables.com/model/1956585-mac-mini-m4-10-inch-2u-rack-mount-deskpi-rackmate)
 
 ### <a name="sbc-shelves"></a>SBC Shelves
 
@@ -322,6 +323,7 @@ Not all gear can be mounted on rack rails. And not every U of space needs to be 
 | [L-com Half Rack Quiet Blower Panel](https://www.l-com.com/patch-panel-server-rack-half-rack-quiet-blower-panel-50-cfm) | 1U | 50 CFM |
 | [L-com Half Rack Universal Multi Shelf](https://www.l-com.com/patch-panel-server-rack-half-rack-1-space-universal-multi-shelf-55-deep-black) | 1U | 5.5" deep |
 | L-com Half Rack Vent Panel | [1U](https://www.l-com.com/patch-panel-server-rack-1-space-half-rack-vent-panel-175), [2U](https://www.l-com.com/patch-panel-server-rack-2-space-half-rack-vent-panel-350) |  |
+| [RunAHomeLab 10" 1U Vented Cantilever Shelf (3D Printable)](https://www.printables.com/model/1956617-10-inch-1u-vented-cantilever-rack-shelf-254-x-200) | 1U | Open-source Build123d STL/STEP, 212mm clear deck, M6 obround slots |
 | [Stalflex Server Rack Shelf Eco 10 inch 1U 150mm, vented](https://www.amazon.co.uk/dp/B087T9MXZF) | 1U | 150mm depth, does not flex |
 
 ## <a name="cable-management"></a>Cable Management
@@ -477,6 +479,7 @@ Here's a collection of cluster-related projects that may be a good test or start
 
   - [Pi Cluster](https://github.com/geerlingguy/pi-cluster) - Build a K3s cluster with 3 or more SBCs
   - [Pi Hosted](https://pi-hosted.com) - Docker and Portainer-based Pi hosting
+  - [RunAHomeLab 3D Rack Builder](https://runahomelab.com/rack-builder-3d/) - Free browser-based 3D 10" rack planner (DeskPi RackMate 4U–12U, Explode view, U-scale blueprint, and cable clearance checks)
   - [Top500 Benchmark](https://github.com/geerlingguy/top500-benchmark) - Benchmark your cluster with HPL (High Performance Linpack)
 
 ## <a name="license"></a>License
