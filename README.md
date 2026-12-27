@@ -275,6 +275,7 @@ There are a variety of commercial options to mount Mini ITX motherboards (or SBC
   - [Rackify 10" 1U mounts for Lenovo Tiny, HP Mini and Dell Micro](https://rackify.net/collections/10-inch-rack-mounts) (with optional keystone slots next to the PC, 3D printed in Nashville)
   - [Rack Mount Plates 10" CNC Aluminum Mounts](https://www.rackmountplates.com/mounts/10-inch-mini-rack-1u-metal-mount-deskpi-rackmate) (laser-cut and press-brake formed 5052-H32 aluminum 1U–2U mounts for 1L Mini-PCs, Mac mini M4, NVIDIA DGX Spark / GB10, and UniFi gateways; ships to US only)
   - [Raw Hardware R-CASE mITX 10"](https://rawhardware.com/r-case-7-mitx-10)
+  - [MiniRackWorks 10" 1U mount for Lenovo ThinkCentre Tiny (3D printed PETG, ships within the EU)](https://minirackworks.etsy.com/listing/4625491756)
 
 ### <a name="sbc-shelves"></a>SBC Shelves
 
