@@ -45,6 +45,8 @@ For screws, some manufacturers forego threads and use square holes for cage nuts
 
 [See issue #29](https://github.com/geerlingguy/mini-rack/issues/29) for more discussion around mini rack dimensions.
 
+To check whether devices fit side-by-side in 10" or 19" racks, see the open-source [EIA-310 Rack Fit Calculator](https://github.com/BayProto/rack-fit-calculator).
+
 ## <a name="community"></a>Community
 
 Visit [Project MINI RACK Issues](https://github.com/geerlingguy/mini-rack/issues) to discuss your own mini rack builds, ask for help finding a particular piece of equipment, or to share your experience.
