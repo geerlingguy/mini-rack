@@ -323,6 +323,7 @@ Not all gear can be mounted on rack rails. And not every U of space needs to be 
 | [L-com Half Rack Universal Multi Shelf](https://www.l-com.com/patch-panel-server-rack-half-rack-1-space-universal-multi-shelf-55-deep-black) | 1U | 5.5" deep |
 | L-com Half Rack Vent Panel | [1U](https://www.l-com.com/patch-panel-server-rack-1-space-half-rack-vent-panel-175), [2U](https://www.l-com.com/patch-panel-server-rack-2-space-half-rack-vent-panel-350) |  |
 | [Stalflex Server Rack Shelf Eco 10 inch 1U 150mm, vented](https://www.amazon.co.uk/dp/B087T9MXZF) | 1U | 150mm depth, does not flex |
+| [James Yaeger 1U Vented Shelf (free 3D printable)](https://www.printables.com/model/1986144-10-inch-rack-1u-vented-shelf-220-mm-beds-no-suppor) | 1U | Free STL/STEP, prints on 220mm beds at 45°, no supports; AI-assisted design, render preview, check fit/tolerances |
 
 ## <a name="cable-management"></a>Cable Management
 
